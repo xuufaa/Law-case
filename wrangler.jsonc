@@ -1,7 +1,8 @@
 {
   "name": "law-case",
-  "compatibility_date": "2026-12-17",
+  "compatibility_date": "2026-12-26",
   "assets": {
-    "directory": "_site"
+    "directory": ".",
+    "not_found_handling": "404-page"
   }
 }
